@@ -25,3 +25,5 @@ for step in range(10):
     print(f"step {step}: token id {next_id} -> {model.decode([next_id])!r}")
 
 print("\nfull text:", model.decode(input_ids))
+
+# test
