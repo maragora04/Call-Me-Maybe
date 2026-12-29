@@ -15,4 +15,4 @@ venv/
 
 data/output/
 
-scratch_*
+scratch*

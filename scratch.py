@@ -26,4 +26,4 @@ for step in range(10):
 
 print("\nfull text:", model.decode(input_ids))
 
-# test
+# test 2
